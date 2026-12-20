@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a5cf6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Research Planner">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <title>Research Planner</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #e9eef5;
+    }
+    iframe {
+      border: 0;
+      width: 100vw;
+      height: 100dvh;
+      display: block;
+    }
+    @media (prefers-color-scheme: dark) {
+      html, body { background: #1c2331; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Replace the URL below with your deployed Google Apps Script /exec URL -->
+  <iframe
+    src="https://script.google.com/a/macros/iittp.ac.in/s/AKfycbyl2v3RpG6KDFmZt7jsIT94wRCSjrACoTRe4UiCIEvL6y9sdrbStlARRgIfjYDp5qEC/exec"
+    allow="clipboard-read; clipboard-write; fullscreen"
+    referrerpolicy="no-referrer-when-downgrade"
+    title="Research Planner">
+  </iframe>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
